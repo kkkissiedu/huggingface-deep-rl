@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Models, videos and logs (the Hub holds the trained models)
+*.zip
+*.pkl
+*.pth
+*.pt
+saved_models/
+videos/
+*.mp4
+runs/
+logs/
+
+# Secrets and editors
+.env
+*.key
+.vscode/
+.idea/
