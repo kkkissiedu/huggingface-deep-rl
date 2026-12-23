@@ -7,7 +7,7 @@ My assignments for the Hugging Face Deep Reinforcement Learning Course, one fold
 | Folder  | Lab                     | Environment             | Algorithm  |
 |---------|-------------------------|-------------------------|------------|
 | `unit1` | Lunar Lander            | LunarLander-v3          | PPO (SB3)  |
-| `unit2` | Frozen Lake and Taxi    | FrozenLake-v1, Taxi-v3  | Q-learning |
+| `unit2` | Frozen Lake and Taxi    | FrozenLake-v1, Taxi-v4   | Q-learning |
 
 ## Setup
 
@@ -15,4 +15,4 @@ My assignments for the Hugging Face Deep Reinforcement Learning Course, one fold
 conda activate cuda_pt
 ```
 
-Each notebook lists the packages it imports. Trained models and videos are not committed.
+Run a file whole, or cell by cell in VS Code. Models and videos are not committed.
